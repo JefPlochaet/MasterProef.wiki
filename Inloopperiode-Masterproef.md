@@ -1,9 +1,9 @@
-| Datum      | Taak                                                                               | Status | Extra info                                                                                                                                                                |
-|------------|------------------------------------------------------------------------------------|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 29/07/2020 | Kennis maken met github en docker                                                  | Done   |                                                                                                                                                                           |
-| 30/07/2020 | Installeren pytorch. Starten met de tutorials   op de pytorch website              | Done   | Problemen gehad met het installeren van pytorch hierdoor nog niet echt met de tutorials begonnen.  Ook meer docker aan het bekijken en hoe ik een   Dockerfile moet maken |
-| 01/08/2020 | Meer opzoeken over de Dockerfile en testen                                         | Done   | Zelf dockerfile opgesteld gebaseerd op ubuntu waarin ik pytorch  installeer en gebruik                                                                                    |
-| 04/08/2020 | Verder de tutorial doorlopen van pytorch                                           | Done   |                                                                                                                                                                           |
-| 05/08/2020 | Aanpassingen uit de mail van m. Callemein uitvoeren. Verder de tutorial doorlopen. | Done   | Nog steeds problemen met het installeren van CUDA                                                                                                                         |
-| 09/08/2020 | CUDA installeren en testen                                                         | Done   |                                                                                                                                                                           |
-| 10/08/2020 | Verder werken aan tutorial van pytorch, deze keer met CUDA                         | Bezig  |                                                                                                                                                                           |
+| Datum | Taak | Status | Extra info |
+|-|-|-|-|
+| 29/07/2020 | Kennis maken met github en docker | Done |  |
+| 30/07/2020 | Installeren pytorch. Starten met de tutorials   op de pytorch website | Done | Problemen gehad met het installeren van pytorch hierdoor nog niet echt met de tutorials begonnen.  Ook meer docker aan het bekijken en hoe ik een   Dockerfile moet maken |
+| 01/08/2020 | Meer opzoeken over de Dockerfile en testen | Done | Zelf dockerfile opgesteld gebaseerd op ubuntu waarin ik pytorch  installeer en gebruik |
+| 04/08/2020 | Verder de tutorial doorlopen van pytorch | Done |  |
+| 05/08/2020 | Aanpassingen uit de mail van m. Callemein uitvoeren. Verder de tutorial doorlopen. | Done | Nog steeds problemen met het installeren van CUDA |
+| 09/08/2020 | CUDA installeren en testen | Done |  |
+| 10/08/2020 | Verder werken aan tutorial van pytorch, deze keer met CUDA. Maken van klein neuraal netwerk dat images herkent (einde van tutorial) | Done | Neuraal netwerk gemaakt. hiervoor gebruik gemaakt van decifar_10  dataset. Resultaat van dit neuraal netwerk in map opgeslagen van pytorchtut. Ook eerste git commit/push gedaan, Dit is de code van het neurale netwerk. |
