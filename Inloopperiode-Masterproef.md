@@ -7,3 +7,4 @@
 | 05/08/2020 | Aanpassingen uit de mail van m. Callemein uitvoeren. Verder de tutorial doorlopen. | Done | Nog steeds problemen met het installeren van CUDA |
 | 09/08/2020 | CUDA installeren en testen | Done |  |
 | 10/08/2020 | Verder werken aan tutorial van pytorch, deze keer met CUDA. Maken van klein neuraal netwerk dat images herkent (einde van tutorial) | Done | Neuraal netwerk gemaakt. hiervoor gebruik gemaakt van de cifar_10  dataset. Resultaat van dit neuraal netwerk in map opgeslagen van pytorchtut. Ook eerste git commit/push gedaan, Dit is de code van het neurale netwerk. |
+| 12/08/2020 | Inwerken in het theoretische aspect van deep learning. Via Youtube playlist.  | Done | 40 min gezien van grote lecture (niet super informatief). Eerste twee filmpjes gezien van de YouTube reeks. |
