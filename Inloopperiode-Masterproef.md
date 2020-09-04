@@ -13,3 +13,4 @@
 | 25/08/2020 | Over hoofdstuk 4 gaan en beginnen aan hoofdstuk 5 (belangrijk hoofdstuk) | Done | |
 | 26/08/2020 | Verder werken aan hoofdstuk 5 | Done | Hoofdstuk 5 is een relatief zwaar en belangrijk hoofdstuk |
 | 27/08/2020 | Verder gewerkt aan hoofdstuk 5 | Done | Niet veel tijd gehad |
+| 04/09/2020 | Hoofdstuk 5 afgewerkt | Done | |
