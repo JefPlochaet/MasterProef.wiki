@@ -14,4 +14,5 @@
 | 26/08/2020 | Verder werken aan hoofdstuk 5 | Done | Hoofdstuk 5 is een relatief zwaar en belangrijk hoofdstuk |
 | 27/08/2020 | Verder gewerkt aan hoofdstuk 5 | Done | Niet veel tijd gehad |
 | 04/09/2020 | Hoofdstuk 5 afgewerkt | Done | |
-| 20/09/2020 | Zoeken naar goede websites om een dataset van te vergaren | Bezig | Moeilijk te vinden waar alle auto's ongeveer onder dezelfde camerahoek staan. Beste tot nu toe: [https://www.autoblog.com/](https://www.autoblog.com/) |
+| 20/09/2020 | Zoeken naar goede websites om een dataset van te vergaren | Done | Moeilijk te vinden waar alle auto's ongeveer onder dezelfde camerahoek staan. Beste tot nu toe: [https://www.autoblog.com/](https://www.autoblog.com/) |
+| 23/09/2020 | Het maken van een webscraper voor het automatisch downloaden van een dataset | Bezig | Bedoeling is dat deze voor verschillende merken, modellen en jaartallen foto's download van de autoblog website |
