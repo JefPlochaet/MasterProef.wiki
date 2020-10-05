@@ -17,4 +17,4 @@
 | 20/09/2020 | Zoeken naar goede websites om een dataset van te vergaren | Done | Moeilijk te vinden waar alle auto's ongeveer onder dezelfde camerahoek staan. Beste tot nu toe: [https://www.autoblog.com/](https://www.autoblog.com/) |
 | 23/09/2020 | Het maken van een webscraper voor het automatisch downloaden van een dataset | Done | Bedoeling is dat deze voor verschillende merken, modellen en jaartallen foto's download van de autoblog website |
 | 25/09/2020 | Afwerken van webscraper en downloaden van dataset | Done | Sommige foto's zijn ook van het interieur. Soms foto's van voor 2000/2001 die niet echt bruikbaar gaan zijn. Niet alle foto's gedownload enkel van een paar merken en modellen. |
-| 30/09/2020 | Schrijven inloopverslag en planning maken. Pytorch tutorials voltooien.| Bezig | |
+| 30/09/2020 | Schrijven inloopverslag en planning maken. Pytorch tutorials voltooien. Verder aanpassen van dataset zodat de verschillende cameraviews gesorteerd worden.| Bezig | |
