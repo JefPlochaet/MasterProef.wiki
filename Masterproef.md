@@ -19,3 +19,4 @@
 | 25/09/2020 | Afwerken van webscraper en downloaden van dataset | Done | Sommige foto's zijn ook van het interieur. Soms foto's van voor 2000/2001 die niet echt bruikbaar gaan zijn. Niet alle foto's gedownload enkel van een paar merken en modellen. |
 | 30/09/2020 | Schrijven inloopverslag en planning maken. Pytorch tutorials voltooien. Verder aanpassen van dataset zodat de verschillende cameraviews gesorteerd worden. Code webscraper op git pushen.| Done | |
 | 07/10/2020 | Pytorch tutorials afgewerkt. Kijken naar pytorch lightning. Papers opzoeken rond frame prediction | Bezig | |
+| 16/10/2020 | Beginnen schrijven van een kleine inleiding over deep learning. Verder opzoeken van frame prediction papers | Done | Paper gevonden die goede resultaten behaalt maar de techniek die ze gebruiken is wel vrij moeilijk | 
