@@ -1,2 +1,2 @@
 1. [PredRNN:](https://papers.nips.cc/paper/6689-predrnn-recurrent-neural-networks-for-predictive-learning-using-spatiotemporal-lstms.pdf) 
-> Stelt een predictive Recurrent Neural Network voor. Memory states die bij verschillende LSTMs behoren kunnen nu met elkaar communiceren. 
+> Stelt een predictive Recurrent Neural Network voor. Memory states die bij verschillende LSTMs behoren kunnen nu met elkaar communiceren. De architectuur is gebaseerd op het idee dat een predicitve learning systeem de spatial appearences EN temporal variations moet memoriseren in a unified pool. Memory states vloeien doorheen heel het netwerk in een zigzag patroon. 
