@@ -20,3 +20,4 @@
 | 30/09/2020 | Schrijven inloopverslag en planning maken. Pytorch tutorials voltooien. Verder aanpassen van dataset zodat de verschillende cameraviews gesorteerd worden. Code webscraper op git pushen.| Done | |
 | 07/10/2020 | Pytorch tutorials afgewerkt. Kijken naar pytorch lightning. Papers opzoeken rond frame prediction | Bezig | |
 | 16/10/2020 | Beginnen schrijven van een kleine inleiding over deep learning. Verder opzoeken van frame prediction papers | Done | Paper gevonden die goede resultaten behaalt maar de techniek die ze gebruiken is wel vrij moeilijk | 
+| 28/10/2020 | Papers lezen over video prediction, momenteel vooral RNN gebaseerd. Basis deel van literatuurstudie verder schrijven. | Bezig | |
