@@ -21,3 +21,4 @@
 | 07/10/2020 | Pytorch tutorials afgewerkt. Kijken naar pytorch lightning. Papers opzoeken rond frame prediction | Bezig | |
 | 16/10/2020 | Beginnen schrijven van een kleine inleiding over deep learning. Verder opzoeken van frame prediction papers | Done | Paper gevonden die goede resultaten behaalt maar de techniek die ze gebruiken is wel vrij moeilijk | 
 | 28/10/2020 | Papers lezen over video prediction, momenteel vooral RNN gebaseerd. Basis deel van literatuurstudie verder schrijven. | Bezig | |
+| 01/11/2020 | Verder schrijven aan basis literatuurstudie | Done | Buiten het GAN gedeelte is dit bijna afgerond (denk ik). Natuurlijk kan er nog altijd iets veranderen in de toekomst... |
