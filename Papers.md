@@ -11,3 +11,5 @@
 
 5. [ Retrospective Cycle GAN](https://openaccess.thecvf.com/content_CVPR_2019/papers/Kwon_Predicting_Future_Frames_Using_Retrospective_Cycle_GAN_CVPR_2019_paper.pdf)
 > Pak betere resultaten dan in 4
+
+6. [Stochastic Adversarial Video Prediction](https://arxiv.org/pdf/1804.01523.pdf)
