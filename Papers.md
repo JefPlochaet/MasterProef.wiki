@@ -8,3 +8,6 @@
 
 4. [Beyond Mean Square Error: (2015-2016)](https://arxiv.org/pdf/1511.05440.pdf)
 > GAN
+
+5. [ Retrospective Cycle GAN](https://openaccess.thecvf.com/content_CVPR_2019/papers/Kwon_Predicting_Future_Frames_Using_Retrospective_Cycle_GAN_CVPR_2019_paper.pdf)
+> Pak betere resultaten dan in 4
