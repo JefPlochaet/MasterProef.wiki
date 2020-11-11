@@ -7,9 +7,13 @@
 > Oude paper (2015), werd naar gerefereerd door beide vorige papers (dacht interessant eens te bekijken). Stellen **convolutional LSTM** voor, gebruiken dit voor het _precipitation nowcasting probleem_. Ze stellen een FC-LSTM netwerk voor met convolutional structures tussen input en state en tussen state en state. --> ConvLSTM. Stacken meedere ConvLSTM lagen. Gebruik gemaakt van zeropadding (state of the outside world is zero). Twee netwerken, encoding netwerk en forcasting netwerk. Encoding zorgt voor een compressie van de sequentie naar een tensor, forcasting netwerk neemt deze tensor en gebruikt deze voor een predictie te maken. Beter dan FC-LSTM.
 
 4. [Beyond Mean Square Error: (2015-2016)](https://arxiv.org/pdf/1511.05440.pdf)
-> Door bluury predications met MSE, stellen zij 3 andere methoden voor (a multi-scale architecture, an adversarial training method, and an image gradient difference loss function). Focussen om direct in de pixel space te voorspellen. Willen minder blurry results krijgen. Zeggen dat blurry results bij andere kunnen liggen aan averaging of predictions, l2 loss function. 
+> EERSTE APPLICATIE GANS IN VID PRED. Door blurry predictions met MSE, stellen zij 3 andere methoden voor (a multi-scale architecture, an adversarial training method, and an image gradient difference loss function). Focussen om direct in de pixel space te voorspellen. Willen minder blurry results krijgen. Zeggen dat blurry results bij andere kunnen liggen aan averaging of predictions, l2 loss function. Nadelen van enkel een convolutioneel net te gebruiken: enkel short-range dependencies. Output moet zelfde resolutie zijn als input -> combine multiple scales linearly as in the reconstruction process of a Laplacian pyramid. 
+Multi scale network: resolution gets bigger and bigger in scales. Scales use prediction of previous scale as starting point. 
+Gebruik van GAN zou blurry probleem kunnen oplossen. Loss functions voor G en D worden gegeven.
+IMAGE GRADIENT DIFFERENCE LOSS extra voor wazigheid tegen te gaan.
+Resultaten niet super goed. Vooral een benchmark voor volgende netwerken die gelijkaardige technieken gaan gebruiken.
 
-5. [ Retrospective Cycle GAN](https://openaccess.thecvf.com/content_CVPR_2019/papers/Kwon_Predicting_Future_Frames_Using_Retrospective_Cycle_GAN_CVPR_2019_paper.pdf)
-> Pak betere resultaten dan in 4
+5. [ Retrospective Cycle GAN: 2019](https://openaccess.thecvf.com/content_CVPR_2019/papers/Kwon_Predicting_Future_Frames_Using_Retrospective_Cycle_GAN_CVPR_2019_paper.pdf)
+> 
 
 6. [Stochastic Adversarial Video Prediction](https://arxiv.org/pdf/1804.01523.pdf)
