@@ -14,6 +14,7 @@ IMAGE GRADIENT DIFFERENCE LOSS extra voor wazigheid tegen te gaan.
 Resultaten niet super goed. Vooral een benchmark voor volgende netwerken die gelijkaardige technieken gaan gebruiken.
 
 5. [ Retrospective Cycle GAN: 2019](https://openaccess.thecvf.com/content_CVPR_2019/papers/Kwon_Predicting_Future_Frames_Using_Retrospective_Cycle_GAN_CVPR_2019_paper.pdf)
-> 
+> Presenteren een unified generative adversarial network. Trainen 1 generator (G) die toekomstige en verleden beelden kan voorspellen. Twee discriminators, voor fake frames (DA) en voor fake sequences(DB). Volgens hen zorgt dit voor een betere performantie algemeen. In introductie uitleg waarom pixel wijze predictie niet robuust is. Betere resultaten dan predNet ondanks predNet 10 fotos als input neemt en deze maar 4!!!
 
 6. [Stochastic Adversarial Video Prediction](https://arxiv.org/pdf/1804.01523.pdf)
+Nog niet gelezen
