@@ -23,3 +23,4 @@
 | 28/10/2020 | Papers lezen over video prediction, momenteel vooral RNN gebaseerd. Basis deel van literatuurstudie verder schrijven. | Bezig | |
 | 01/11/2020 | Verder schrijven aan basis literatuurstudie | Done | Buiten het GAN gedeelte is dit bijna afgerond (denk ik). Natuurlijk kan er nog altijd iets veranderen in de toekomst... |
 | 04/11/2020 | Statistieken verzamelen over dataset en in thesis zetten | Done | |
+| 11/11/2020 | Verder zoeken naar GAN papers en lezen. Beschrijven GAN in thesis| Bezig | |
