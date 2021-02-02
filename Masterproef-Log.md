@@ -26,3 +26,5 @@
 | 11/11/2020 | Verder zoeken naar GAN papers en lezen. Beschrijven GAN in thesis| Done | |
 | 18/11/2020 | Afwerken GAN gedeelte en alle verbeteringen van m. Ophoff aanpassen | Done | |
 | 20/11/2020 | Bespreken papers in literatuurstudie | Bezig | |
+| 02/02/2021 | Opzoeken van code voor de verschillende netwerken | Bezig | |
+| 02/02/2021 | Informatie over de StyleGAN die m. Goedemé aangeraden had | Nog starten | |
